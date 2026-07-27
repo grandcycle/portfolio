@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>About Me</title>
+    <link rel="stylesheet" href="app.css"/>
+	<style>
+		
+		html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071025 0%,var(--bg) 100%);color:#e6eef6}
+		.container{max-width:900px;margin:48px auto;padding:28px;background:linear-gradient(180deg,#ffffff05,transparent);border-radius:12px;box-shadow:0 6px 30px #02061799}
+		header{display:flex;gap:18px;align-items:center}
+		.avatar{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021022;font-size:36px}
+		h1{margin:0;font-size:26px}
+		p.lead{margin:8px 0 18px;color:var(--muted)}
+		.grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+		.card{background:var(--card);padding:18px;border-radius:10px}
+		.section-title{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+		ul.skills{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+		ul.skills li{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:8px;font-size:13px}
+		.contact a{display:inline-block;margin-right:10px;color:var(--accent);text-decoration:none}
+		footer{margin-top:18px;color:var(--muted);font-size:13px}
+		@media(max-width:760px){.grid{grid-template-columns:1fr}.avatar{width:76px;height:76px;font-size:28px}}
+	</style>
+</head>
+<body>
+	<main class="container">
+		<header>
+			<div class="avatar">HC</div>
+			<div>
+				<h1>About Me —  Harshit Chauhan</h1>
+				<p class="lead">Senior Frontend Engineer, 3D artist, and a happy learner building efficient software applications.</p>
+				<div class="contact">
+					<a href="mailto:chauhan439@gmail.com">chauhan439@gmail.com</a>
+					<a href="https://github.com/grandcycle" target="_blank" rel="noopener">GitHub</a>
+				</div>
+			</div>
+		</header>
+
+		<div style="height:18px"></div>
+
+		<div class="grid">
+			<section class="card">
+				<div class="section-title">About</div>
+				<p>I craft user interfaces with attention to performance, accessibility, and clarity. I enjoy turning complex problems into simple, beautiful solutions. My work spans component libraries, responsive design, and small product launches.</p>
+
+				<div style="height:12px"></div>
+
+				<div class="section-title">Experience</div>
+				<ul>
+					<li><strong>Senior Frontend Engineer</strong> — Truecaller (2021–present)</li>
+					<li><strong>UI Engineer</strong> — Animaker (2020–2021)</li>
+                    <li><strong>Product Developer</strong> — Intellect Design Arena (2018–2020)</li>
+
+				</ul>
+
+				<div style="height:12px"></div>
+				<div class="section-title">Education</div>
+				<p>B.Tech. Computer Science — Manipal Institute of Technology, Manipal</p>
+			</section>
+
+			<aside class="card">
+				<div class="section-title">Skills</div>
+				<ul class="skills">
+					<li>HTML</li>
+					<li>CSS</li>
+					<li>JavaScript</li>
+					<li>React</li>
+					<li>Vue</li>
+					<li>Web Devlopment</li>
+				</ul>
+
+				<div style="height:12px"></div>
+				<div class="section-title">Tools</div>
+				<ul class="skills">
+					<li>Vite</li>
+					<li>Git</li>
+					<li>Figma</li>
+                    
+				</ul>
+
+				<footer>
+					<div class="section-title">Open to work</div>
+					<div>Available for freelance and full-time roles. <a href="mailto:chauhan439@gmail.com" style="color:var(--accent)">Get in touch</a></div>
+				</footer>
+			</aside>
+		</div>
+	</main>
+</body>
+</html>
